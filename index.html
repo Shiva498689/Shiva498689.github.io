@@ -1,14 +1,360 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shiva Dubey — AI & Systems Engineering</title><meta name="description" content="IIT Indore Electrical Engineering student Shiva Dubey’s projects, achievements, technical skills and contact details.">
-<link rel="icon" href="mac.png"><link rel="stylesheet" href="style.css"><script defer src="catalog.js"></script><script defer src="reel.js"></script><script defer src="studio.js"></script><link rel="stylesheet" href="showcase.css"><script defer src="showcase.js"></script><script defer src="demos.js"></script><script defer src="terminal.js"></script></head>
-<body><main>
-<header><div class="lights"><button title="Reset to profile" id="home">×</button><button title="Pause animations" id="pause">−</button><button title="Toggle window size" id="zoom">+</button></div><strong>▣　shiva@iit-indore — zsh</strong><a href="resume.pdf" target="_blank">Résumé ↗</a></header>
-<nav aria-label="Sections"></nav>
-<section aria-live="polite"></section>
-<footer><span id="count"></span><div id="dots"></div><span class="hint">Scroll ↓  ·  Sections ← →</span><button id="prev" aria-label="Previous section">←</button><button id="next" aria-label="Next section">→</button></footer>
-</main></body></html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shiva Dubey — Agents, Vision & Systems · IIT Indore</title>
+<meta name="description" content="Shiva Dubey, Electrical Engineering at IIT Indore (2029). AI agents that verify their answers, vision systems for small defects, and simulators that run 10,000 robots in a browser.">
+<meta name="theme-color" content="#0d0d0b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800;125,900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=21">
+<script defer src="app.js?v=21"></script>
+</head>
+<body>
+<canvas id="swarm" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
 
+<header class="hud">
+  <a class="brand" href="#top" aria-label="Back to top">SD<b>/</b>reel</a>
+  <div class="hud-ch" aria-live="polite"><span id="chNum">00</span><span id="chName">Cold open</span></div>
+  <div class="hud-r">
+    <span class="rec" aria-hidden="true"><i></i><span id="tc">00:00:00</span></span>
+    <a class="hud-cv" href="resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
+  </div>
+</header>
 
+<nav class="scrub" aria-label="Chapters">
+  <div class="scrub-bar"><div id="scrubFill"></div></div>
+  <div class="scrub-ticks" id="ticks"></div>
+</nav>
 
+<main>
 
+<!-- ───────────── 00 · COLD OPEN ───────────── -->
+<section id="top" class="hero" data-scene data-swarm="ring" data-ch="00" data-name="Cold open">
+<div class="stage">
+  <div class="hero-in">
+    <p class="kicker reveal"><span class="dot"></span>Engineering reel · 2026 · runtime ≈ 4 min of scrolling</p>
+    <h1 class="nameplate" aria-label="Shiva Dubey">
+      <span class="np-row" aria-hidden="true"><span class="np-tag">N.01</span><span class="np-word">Shiva</span></span>
+      <span class="np-row" aria-hidden="true"><span class="np-tag">N.02</span><span class="np-word">Dubey<i class="np-sq"></i></span></span>
+      <span class="np-meta" aria-hidden="true"><span>EE · IIT Indore</span><span>Agents / Vision / Systems</span><span>Build 2026</span></span>
+    </h1>
+    <p class="lede reveal">I build AI agents that <span class="t-check">check their own answers</span>, vision systems that find what's <span class="t-small">small</span>, and simulators fast enough to run <span class="t-count" data-to="10000">0</span> robots in a browser tab.</p>
+    <dl class="spec reveal">
+      <div><dt>Now</dt><dd>B.Tech Electrical Engineering, IIT Indore · 2nd year · graduating 2029</dd></div>
+      <div><dt>Works on</dt><dd>Multi-agent systems · retrieval · computer vision · inference &amp; simulation</dd></div>
+      <div><dt>Based in</dt><dd>Indore, India</dd></div>
+    </dl>
+    <a class="cue reveal" href="#story"><span>Scroll to play</span><i aria-hidden="true"></i></a>
+  </div>
+  <p class="hero-note" aria-hidden="true">fig. 0 — a swarm in uniform circle formation.<br>Keep an eye on it.</p>
+</div>
+</section>
+
+<!-- ───────────── 01 · ORIGIN ───────────── -->
+<section id="story" class="story" data-scene data-swarm="trail" data-ch="01" data-name="Origin">
+  <div class="stage">
+    <div class="story-head">
+      <p class="label">Chapter 01</p>
+      <h2>Origin<em>, in six frames.</em></h2>
+    </div>
+    <div class="track" id="track" data-waves data-per-desk="1">
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">JEE Main</span><span class="f-idx">01 / 06</span></div>
+        <p class="f-num"><span data-count="99.49" data-dec="2">0</span></p>
+        <p class="f-unit">percentile</p>
+        <p class="f-copy">The first filter: physics, chemistry and mathematics against a clock.</p>
+      </article>
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">JEE Advanced</span><span class="f-idx">02 / 06</span></div>
+        <p class="f-num"><span class="f-small">AIR </span><span data-count="3649" data-dec="0">0</span></p>
+        <p class="f-unit">All India Rank · Common Rank List</p>
+        <p class="f-copy">The exam that opens the IIT system.</p>
+      </article>
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">IIT Indore</span><span class="f-idx">03 / 06</span></div>
+        <p class="f-num">EE<span class="f-small"> ’29</span></p>
+        <p class="f-unit">B.Tech · Electrical Engineering</p>
+        <p class="f-copy">Now in second year. Circuits and signals in class; agents, vision and inference engines everywhere else.</p>
+      </article>
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">IITISoC</span><span class="f-idx">04 / 06</span></div>
+        <p class="f-num">Bronze</p>
+        <p class="f-unit">IIT Indore · student innovation program</p>
+        <p class="f-copy">The first proof that the side projects could compete.</p>
+      </article>
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">Inter IIT Tech Meet 15.0</span><span class="f-idx">05 / 06</span></div>
+        <p class="f-num"><span data-count="93.8" data-dec="1">0</span><span class="f-small">%</span></p>
+        <p class="f-unit">Team 2152 · ATLAS-X · availability</p>
+        <p class="f-copy">Locating a drone from one thermal frame, without GPS, on a 15&nbsp;W edge computer.</p>
+      </article>
+      <article class="frame">
+        <div class="f-head"><span class="f-tag">From scratch</span><span class="f-idx">06 / 06</span></div>
+        <p class="f-num">0 → 1</p>
+        <p class="f-unit">Transformer · autograd · ANN / CNN / RNN</p>
+        <p class="f-copy">Attention, backprop and convolution written by hand before reaching for the frameworks.</p>
+      </article>
+    </div>
+    <div class="narr" data-narr>
+      <p>A percentile is a filter. What matters is what gets <b>built</b> after it.</p>
+      <p>Second year, and the work already spans agents, vision and systems code.</p>
+      <p>Next: field reports. Each one is a project, and exactly what Shiva did on it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────── 02 · FIELD REPORTS ───────────── -->
+<div class="chapter-card" id="work" data-scene data-swarm="drift" data-ch="02" data-name="Field reports">
+  <div class="stage">
+  <p class="label">Chapter 02</p>
+  <h2>Field reports<em>.</em></h2>
+  <dl class="meta-row reveal"><div><dt>reels</dt><dd>6 + 6 in the archive</dd></div><div><dt>domains</dt><dd>agents · vision · systems</dd></div><div><dt>controls</dt><dd>scroll = scrub</dd></div><div><dt>voice</dt><dd><em>serif</em> human · <code>mono</code> machine</dd></div></dl>
+  <p class="chapter-sub">Six projects, scrubbed like footage. Each monitor is a timeline driven by your scroll, and the captions are the commentary track.</p>
+  </div>
+</div>
+
+<section class="scene" id="lcm" data-scene data-swarm="lcm" data-ch="02.1" data-name="LCM Simulator">
+  <div class="stage">
+    <div class="monitor">
+      <div class="m-bar"><span>FEED 02.1</span><span>LOOK · COMPUTE · MOVE</span><span class="live">● LIVE</span></div>
+      <div class="m-body m-swarm" id="lcmBox"><span class="m-phase" id="lcmPhase">scatter</span><span class="m-foot">In-page swarm, illustrative. The real simulator runs 10,000.</span></div>
+    </div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.1</span><span class="b-tag">Open source · Rust · WebAssembly</span></div>
+      <div class="b-title"><h3>LCM Simulator</h3><p class="b-one">An open-source simulator for swarms of robots that look, compute and move with no leader and no memory. Deterministic, and bit-identical between native and browser builds.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>60 fps</b><span>with 10,000 robots, CPU only</span></li>
+        <li><b>99–357×</b><span>faster in the browser than the Python engine</span></li>
+        <li><b>~1,500</b><span>lines: my Sequential Pattern Formation port</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">what i did</p><p>Implemented <strong>Sequential Pattern Formation</strong> (Algorithms 1 and 7 of arXiv:2412.10733) for disoriented robots that get a fresh random frame at every look, with tests proving the result doesn't depend on frame, IDs or counts, and a line-by-line map from paper to code. Ported <strong>Uniform Circle Formation</strong> and <strong>Smallest Enclosing Circle</strong>, rewriting Welzl's algorithm iteratively so it stays bit-exact with the Python reference without overflowing the WebAssembly stack.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>Rust</i><i>WebAssembly</i><i>Web Workers</i><i>Canvas</i></p><p class="b-links"><a href="https://drdebmath.github.io/LCMmodel/" target="_blank" rel="noopener">Run the simulator ↗</a><a href="https://drdebmath.github.io/LCMmodel/web/docs.html" target="_blank" rel="noopener">Flowcharts ↗</a><a href="https://github.com/Shiva498689/LCMmodel" target="_blank" rel="noopener">Code ↗</a></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>Look closely. The dots you've been watching since the first frame are <b>robots</b>.</p>
+      <p>Each one wakes on its own clock, looks, computes and moves. The <b>orange</b> ones are moving right now.</p>
+      <p>No leader, no memory, and still they gather to <span class="t-one">a single point</span>.</p>
+      <p>The real simulator runs ten thousand of them at 60 fps, and replays every run from a single seed.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="dd" data-scene data-swarm="drift" data-ch="02.2" data-name="The Wall Street DD">
+  <div class="stage">
+    <div class="monitor"><div class="m-bar"><span>FEED 02.2</span><span>LANGGRAPH · 7 NODES</span><span class="live">● LIVE</span></div>
+      <div class="m-body"><canvas data-draw="dd" role="img" aria-label="Three data sources feed one agent state, 32 questions are answered, Monte Carlo valuation paths are drawn, and Word and Excel reports are produced."></canvas></div></div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.2</span><span class="b-tag">AI agents · Finance</span></div>
+      <div class="b-title"><h3>The Wall Street DD</h3><p class="b-one">Due diligence on a listed company, from SEC filings to a Word report and an Excel model, where every number is computed, not generated.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>7 nodes</b><span>LangGraph, two parallel stages, fan-out and fan-in</span></li>
+        <li><b>10,000</b><span>seeded Monte Carlo trials, the same result every run</span></li>
+        <li><b>0</b><span>numbers produced by the LLM</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">what i did</p><p><strong>The graph.</strong> Ingestion and a market agent using tools from my own FastMCP server run in parallel, fan out to metric-graph, narrative and formula branches, then fan in to risk flagging and the report.<br><strong>The numbers.</strong> Monte Carlo DCF, Piotroski, Beneish, Ohlson and Merton distance-to-default run in plain NumPy, each isolated so one missing filing field can't sink the rest. The LLM only reads the pre-computed graph and writes the judgement.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>LangGraph</i><i>FastMCP</i><i>NetworkX</i><i>NumPy</i><i>edgartools</i><i>FastAPI</i></p><p class="b-links"><a href="https://github.com/Shiva498689/Financial-Due-diligence-System-your-New-Financial-companion" target="_blank" rel="noopener">Code ↗</a></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>Two agents start at once: one reads SEC filings, the other asks live markets through <b>MCP</b> tools.</p>
+      <p>Their shared state fans out into three branches, then gathers back for risk flagging.</p>
+      <p>The discipline: every number is computed in <b>Python</b>. Ten thousand seeded trials, the same answer every run.</p>
+      <p>The model only reads those numbers and writes the judgement. It never does the <s>arithmetic</s>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="josh" data-scene data-swarm="drift" data-ch="02.3" data-name="JOSH AI">
+  <div class="stage">
+    <div class="monitor"><div class="m-bar"><span>FEED 02.3</span><span>ORCHESTRATOR → VERIFIER → FORMATTER</span><span class="live">● LIVE</span></div>
+      <div class="m-body"><canvas data-draw="josh" role="img" aria-label="A question is routed to specialist agents, a verifier rejects an unsupported claim, and the checked answer streams back."></canvas></div></div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.3</span><span class="b-tag">AI agents · Retrieval</span></div>
+      <div class="b-title"><h3>JOSH AI</h3><p class="b-one">A JoSAA counselling assistant for JEE aspirants that won't state anything its tools can't back up.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>7</b><span>specialist agents behind one orchestrator</span></li>
+        <li><b>Dense + BM25</b><span>hybrid retrieval with reranking</span></li>
+        <li><b>Verifier</b><span>cross-checks every claim against tool logs</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">what i did</p><p>Built the Orchestrator–Verifier–Formatter graph in LangGraph, the hybrid Qdrant + BM25Okapi retrieval, PostgreSQL access through asyncpg pools, a thread-safe API key rotator and SSE streaming to a canvas front end.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>LangGraph</i><i>Qdrant</i><i>PostgreSQL</i><i>asyncpg</i><i>FastAPI</i></p><p class="b-links"><a href="https://github.com/Shiva498689/JOSHAI" target="_blank" rel="noopener">Code ↗</a></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>A student asks about cutoffs. The orchestrator routes the question to the right specialists.</p>
+      <p>Seven agents, one source of truth: the database and the official documents.</p>
+      <p>Here's the part that matters: the verifier strikes any claim that isn't in the <b>tool logs</b>.</p>
+      <p>Only checked answers stream back to the student.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="atlas" data-scene data-swarm="drift" data-ch="02.4" data-name="ATLAS-X · Inter IIT">
+  <div class="stage">
+    <div class="monitor"><div class="m-bar"><span>FEED 02.4</span><span>LWIR → SATELLITE · NO GNSS</span><span class="live">● LIVE</span></div>
+      <div class="m-body"><canvas data-draw="atlas" role="img" aria-label="A thermal drone frame is matched against a satellite map, candidates are verified geometrically, and a position fix is reported."></canvas></div></div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.4</span><span class="b-tag">Vision · Inter IIT Tech Meet 15.0 · Team 2152</span></div>
+      <div class="b-title"><h3>ATLAS-X</h3><p class="b-one">Finding where a drone is from a single thermal frame and a satellite map, with no GPS, on an edge computer.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>86.52%</b><span>combined accuracy, up from 82.60%</span></li>
+        <li><b>0</b><span>gross errors on 1,000 competition + 1,051 real flight frames</span></li>
+        <li><b>19.6 → 4.6 s</b><span>mean latency on a 15 W Jetson Orin NX</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">team result</p><p>No training and no learned embeddings. Eight-channel MIND self-similarity descriptors are matched by frequency-domain correlation over a six-level map pyramid; candidates are verified in the camera's own view with early stopping; a decision engine abstains when a rival candidate is too close; pose is fused only if it passes a χ² gate. 93.8% availability, 6.2 m median error, and 78.3 GB of maps stored in 6.02 GB.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>MIND</i><i>ELoFTR</i><i>IPPE PnP</i><i>Jetson Orin NX</i></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>One thermal frame from a drone. <s>No GPS.</s> <span class="t-huge">Where is it?</span></p>
+      <p>No learned embeddings: the system matches the structure of the ground, which survives the jump from heat to light.</p>
+      <p>Every candidate is checked geometrically. If the evidence is weak, it abstains instead of <s>guessing</s>.</p>
+      <p>Mean latency fell from 19.59 s to 4.56 s, on a 15-watt computer that rides on the drone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="cuda" data-scene data-swarm="drift" data-ch="02.5" data-name="Static CUDA Graph engine">
+  <div class="stage">
+    <div class="monitor"><div class="m-bar"><span>FEED 02.5</span><span>NVIDIA L4 · BF16 · 10 SHARED PROMPTS</span><span class="live">● LIVE</span></div>
+      <div class="m-body"><canvas data-draw="cuda" role="img" aria-label="Three inference engines generate tokens side by side; the static CUDA graph engine reaches 28.72 tokens per second against vLLM's 30.15."></canvas></div></div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.5</span><span class="b-tag">Systems · LLM inference</span></div>
+      <div class="b-title"><h3>Static CUDA Graph engine</h3><p class="b-one">A single-request inference engine for Qwen3-4B, built from Hugging Face parts and benchmarked on Modal against vLLM, llama.cpp and a teammate's engine.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>28.72</b><span>tokens/s, my engine</span></li>
+        <li><b>30.15</b><span>tokens/s, vLLM with compiled CUDA graphs</span></li>
+        <li><b>45M</b><span>parameter EAGLE-3-style draft model, designed and trained</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">what i did</p><p>Static KV cache, FlashAttention-2 prefill, and the decode step captured by hand as a CUDA graph, with the attention mask updated on the GPU so nothing syncs back to the CPU inside the graph. Within 5% of vLLM on an L4, and tested on T4 as well. I also trained an EAGLE-3-style draft for speculative decoding; it doesn't beat greedy decoding yet (17.9 tok/s), and the benchmarks say so.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>PyTorch</i><i>CUDA Graphs</i><i>FlashAttention-2</i><i>Modal</i></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>Same GPU, same prompts, three engines.</p>
+      <p>Eager decoding launches every kernel separately. Shiva's engine records the whole decode step once and <b>replays</b> it.</p>
+      <p><span class="t-huge">28.72</span> tokens a second: within five percent of vLLM's 30.15.</p>
+      <p>And when speculative decoding came out slower, that went into the results too.</p>
+    </div>
+  </div>
+</section>
+
+<section class="scene" id="pcb" data-scene data-swarm="drift" data-ch="02.6" data-name="PCB defect detection">
+  <div class="stage">
+    <div class="monitor"><div class="m-bar"><span>FEED 02.6</span><span>SLICING-AIDED INSPECTION</span><span class="live">● LIVE</span></div>
+      <div class="m-body"><canvas data-draw="pcb" role="img" aria-label="A circuit board is scanned tile by tile, small defects are boxed, and a vision-language model describes one."></canvas></div></div>
+    <div class="brief">
+      <div class="b-head"><span class="b-id">02.6</span><span class="b-tag">Vision · Detection</span></div>
+      <div class="b-title"><h3>PCB defect detection</h3><p class="b-one">Finding defects a few pixels wide in high-resolution circuit board images.</p></div>
+      <div class="b-waves" data-waves data-per-desk="1">
+      <div class="b-mod"><p class="b-lab">metrics</p><ul class="stats">
+        <li><b>Tile by tile</b><span>slicing-aided inference keeps small defects at full detail</span></li>
+        <li><b>YOLO + VLM</b><span>the detector finds, the language model explains</span></li>
+      </ul></div>
+      <div class="b-mod b-did"><p class="b-lab">what i did</p><p>Built the pipeline: SAHI slices each board into overlapping tiles, YOLO detects defects in each tile, detections are merged back to board coordinates, and a vision-language model describes what was found.</p></div>
+      <div class="b-mod b-foot"><p class="b-lab">stack</p><p class="chips"><i>YOLO</i><i>SAHI</i><i>VLMs</i><i>OpenCV</i></p></div>
+      </div>
+    </div>
+    <div class="narr" data-narr>
+      <p>A full board image is <span class="t-huge">huge</span>. A missing hole is a <span class="t-tiny">few pixels</span>.</p>
+      <p>So the image is sliced into overlapping tiles, and each tile is inspected at full detail.</p>
+      <p>The detector finds the defect; a vision-language model says what it is.</p>
+    </div>
+  </div>
+</section>
+
+<section class="archive" data-scene data-swarm="drift" data-ch="02.7" data-name="Archive">
+<div class="stage">
+  <div class="archive-head"><p class="label">Also in the archive</p><h2>Smaller reels<em>.</em></h2></div>
+  <div class="grid" data-waves data-per-desk="3">
+    <a class="mod reveal" href="https://github.com/Shiva498689/Cineforge" target="_blank" rel="noopener">
+      <p class="mod-h"><span>A.01</span><span>Generative video</span></p><h4>Cineforge</h4>
+      <p>Text → prompt → image → motion, as independent cloud stages on Modal. Debugged frame-to-frame consistency in SDXL and LTX 2.3 pipelines.</p>
+      <p class="chips"><i>FastAPI</i><i>Modal</i><i>ComfyUI</i><i>SDXL</i></p></a>
+    <a class="mod reveal" href="https://github.com/BhagyeshKothalkar/Gym-Trainer" target="_blank" rel="noopener">
+      <p class="mod-h"><span>A.02</span><span>Vision · VLM</span></p><h4>AI Gym Trainer</h4>
+      <p>Compares your rep with a trainer's: RT-DETR and ViTPose give 17 keypoints and 8 joint angles, frames are aligned by z-scored distance, error moments are clustered, and a vision-language model writes Error / Fix / Cue coaching.</p>
+      <p class="chips"><i>ViTPose</i><i>RT-DETR</i><i>Llama 4 Vision</i></p></a>
+    <a class="mod reveal" href="https://github.com/godofwar1007/IITI-ORACLE-" target="_blank" rel="noopener">
+      <p class="mod-h"><span>A.03</span><span>Agents · RAG</span></p><h4>IITI Bot</h4>
+      <p>A campus assistant over institutional documents. CrewAI agents decompose questions, MongoDB keeps state, and execution traces were evaluated for failure cases.</p>
+      <p class="chips"><i>CrewAI</i><i>MongoDB</i><i>RAG</i></p></a>
+    <a class="mod reveal" href="https://github.com/Shiva498689/mlpack/commit/6270da6f6d6657db1c69f4d24e951947a04bb750" target="_blank" rel="noopener">
+      <p class="mod-h"><span>A.04</span><span>Open source · C++</span></p><h4>mlpack · named layers</h4>
+      <p>Fixes mlpack issue #3966: named layers for FFN, DAGNetwork and RNN, so networks wire as <code>Connect("fc1", "relu")</code> instead of bare indices. Names survive save/load through a backward-compatible serialization bump; 15 new test cases.</p>
+      <p class="chips"><i>C++</i><i>cereal</i><i>Catch2</i></p></a>
+    <div class="mod reveal" id="archive-ml">
+      <p class="mod-h"><span>A.05</span><span>Foundations</span></p><h4>Neural nets from scratch</h4>
+      <p>A decoder-only Transformer in PyTorch, a NumPy autograd engine with computational graphs and backprop, and ANN / CNN / RNN implementations.</p>
+      <p class="chips"><i>PyTorch</i><i>NumPy</i></p></div>
+    <a class="mod reveal" href="https://github.com/Shiva498689/Infinitrix_iris_classification" target="_blank" rel="noopener">
+      <p class="mod-h"><span>A.06</span><span>Machine learning</span></p><h4>Iris classification</h4>
+      <p>Softmax logistic regression vs. a linear-regression classifier on an augmented Iris set, with the maths written out: cross-entropy, gradients, L-BFGS and the normal equation.</p>
+      <p class="chips"><i>scikit-learn</i></p></a>
+  </div>
+</div>
+</section>
+
+<!-- ───────────── 03 · TOOLCHAIN ───────────── -->
+<section id="skills" class="skills" data-scene data-swarm="lattice" data-ch="03" data-name="Toolchain">
+<div class="stage">
+  <div class="skills-head">
+    <p class="label">Chapter 03</p>
+    <h2>Toolchain<em>, running</em><span class="caret"></span></h2>
+    <dl class="meta-row reveal"><div><dt>modules</dt><dd>6</dd></div><div><dt>status</dt><dd class="ok">all running</dd></div><div><dt>languages</dt><dd>Python · C++ · Rust</dd></div><div><dt>input</dt><dd>none needed</dd></div></dl>
+    <p class="chapter-sub">Every module is live: it shows the technique instead of a logo, and points to the project where it was used.</p>
+  </div>
+  <div class="rack" data-waves data-per-desk="3">
+    <article class="unit reveal"><header><span>MOD.01</span><span>Agents &amp; orchestration</span></header><canvas data-mini="agents" aria-hidden="true"></canvas>
+      <div class="u-body"><p>LangGraph state machines, cyclic graphs, parallel branches · CrewAI · MCP · agent evaluation</p><a href="#josh">Used in JOSH AI →</a></div></article>
+    <article class="unit reveal"><header><span>MOD.02</span><span>Retrieval &amp; search</span></header><canvas data-mini="rag" aria-hidden="true"></canvas>
+      <div class="u-body"><p>Qdrant · dense embeddings · BM25 · hybrid fusion · reranking · agentic RAG</p><a href="#dd">Used in The Wall Street DD →</a></div></article>
+    <article class="unit reveal"><header><span>MOD.03</span><span>Vision &amp; generative</span></header><canvas data-mini="vision" aria-hidden="true"></canvas>
+      <div class="u-body"><p>OpenCV · YOLO · SAHI · VLMs · Stable Diffusion XL · ComfyUI · LTX 2.3</p><a href="#pcb">Used in PCB inspection →</a></div></article>
+    <article class="unit reveal"><header><span>MOD.04</span><span>ML foundations</span></header><canvas data-mini="ml" aria-hidden="true"></canvas>
+      <div class="u-body"><p>PyTorch · NumPy · Transformer, autograd, ANN / CNN / RNN from scratch</p><a href="#archive-ml">See the archive →</a></div></article>
+    <article class="unit reveal"><header><span>MOD.05</span><span>Systems &amp; performance</span></header><canvas data-mini="sys" aria-hidden="true"></canvas>
+      <div class="u-body"><p>Python · C++ · Rust · WebAssembly · Web Workers · CUDA graphs</p><a href="#lcm">Used in the LCM Simulator →</a></div></article>
+    <article class="unit reveal"><header><span>MOD.06</span><span>Backend &amp; data</span></header><canvas data-mini="sse" aria-hidden="true"></canvas>
+      <div class="u-body"><p>FastAPI · Server-Sent Events · PostgreSQL · MongoDB · Modal · Pandas · NetworkX</p><a href="#dd">Used in The Wall Street DD →</a></div></article>
+  </div>
+</div>
+</section>
+
+<!-- ───────────── 04 · CONVERGE ───────────── -->
+<section id="contact" class="contact" data-scene data-swarm="gather" data-ch="04" data-name="Converge">
+<div class="stage">
+  <div class="contact-in">
+    <p class="label">Chapter 04 · final frame</p>
+    <h2 class="gather-h">Every robot ends up<br>in <span class="t-same">the same place</span><em>.</em></h2>
+    <p class="lede reveal">Gathering is the problem the swarm was built to study. If you're working on agents, vision or systems that have to be right, let's talk.</p>
+    <div class="converge" id="converge" aria-hidden="true"></div>
+    <div class="ports reveal">
+      <a href="tel:+916263825519"><span>Phone</span>+91 62638 25519</a>
+      <a href="https://github.com/Shiva498689" target="_blank" rel="noopener"><span>GitHub</span>Shiva498689 ↗</a>
+      <a href="https://www.linkedin.com/in/shiva-dubey-b90b36370/" target="_blank" rel="noopener"><span>LinkedIn</span>shiva-dubey ↗</a>
+      <a href="resume.pdf" download="Shiva-Dubey-Resume.pdf"><span>Résumé</span>Download PDF ↓</a>
+    </div>
+  </div>
+  <footer class="credits">
+    <p><span>Written, engineered &amp; directed by</span>Shiva Dubey</p>
+    <p><span>Rendered with</span>HTML, CSS and canvas. No frameworks.</p>
+    <p><span>Set in</span>Archivo · Instrument Serif · IBM Plex</p>
+  </footer>
+</div>
+</section>
+
+</main>
+</body>
+</html>
